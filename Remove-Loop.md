@@ -1,6 +1,6 @@
 # Remove Loop
 Activate this mode by holding down ctrl + shift.  
-While this mode is active a red preview loop will be drawn to show which loop would be removed.
+While this mode is active a red preview loop will be drawn to show which loop would be removed.  
 Remove the loop by left clicking on the mouse.
 \<Insert GIF\>
 
