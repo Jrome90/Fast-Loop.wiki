@@ -1,5 +1,6 @@
 # Sub Modes
 Sub modes can be used together with the single and multi loop modes. 
+While technically they could be categorized as options, I feel they are a little bit more specialized and deserve their own category.  
 
 ## Midpoint  
 Insert the loops at midpoint of the edge mouse is near.  
