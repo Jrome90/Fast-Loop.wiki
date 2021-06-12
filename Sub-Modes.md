@@ -4,11 +4,11 @@ While technically they could be categorized as options, I feel they are a little
 
 ## Midpoint  
 Insert the loops at midpoint of the edge mouse is near.  
-\<Insert GIF \>
+![](https://github.com/Jrome90/Fast-Loop-Images/blob/main/Demo_Midpoint.gif)
 ## Perpendicular  
 Perpendicular: The inserted loop is perpendicular to the edge that the mouse is near.  
-\<Insert GIF \>
+![](https://github.com/Jrome90/Fast-Loop-Images/blob/main/Demo_Perpendicular.gif)
 ## Mirror  
 Mirror the loops across the midpoint of the edge mouse is near.  
-\<Insert GIF \>
+![](https://github.com/Jrome90/Fast-Loop-Images/blob/main/Demo_Mirrored.gif)
 
