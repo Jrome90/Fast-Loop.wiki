@@ -1,4 +1,4 @@
 # Single
 Click to add a single loop.
 
-\<Insert GIF here\>
+![](https://github.com/Jrome90/Fast-Loop-Images/blob/main/Demo_Single.gif)
