@@ -1,13 +1,13 @@
 # Edge Slide
 Activate this mode by holding down alt.  
 While this mode is active click and drag the mouse to slide the selected loop between the adjacent loops.  
-\<Insert GIF\>
+![](https://github.com/Jrome90/Fast-Loop-Images/blob/main/Demo_Edge_Slide.gif)
 
 Both ctrl and shift act as modifier keys to adjust the loops.
 * Hold down ctrl while the mode is active to make the loop you are adjusting match the shape of the nearest adjacent loop.  
-\<Insert GIF\>
+![](https://github.com/Jrome90/Fast-Loop-Images/blob/main/Demo_Edge_Slide_Ctrl.gif)
 * Hold down shift to preserve the shape of the loop.  
-\<Insert GIF\>
+![](https://github.com/Jrome90/Fast-Loop-Images/blob/main/Demo_Edge_Slide_Shift.gif)
 
 ### For Maya Navigation Style users
 Activate the option "Toggle edge slide with spacebar" in the addon preferences.
