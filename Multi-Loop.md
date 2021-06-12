@@ -9,4 +9,4 @@ Pressing W on the keyboard toggles the ability to change the scale value when mo
 
 Mutli loop mode has one option that is exclusive to it. That option is Multi loop offset. You can read more about it here \<Insert link to Option\>
 
-\<Insert GIF\>
+![](https://github.com/Jrome90/Fast-Loop-Images/blob/main/Demo_Multi.gif)
