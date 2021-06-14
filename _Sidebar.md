@@ -6,7 +6,8 @@
 [Edge Slide](https://github.com/Jrome90/Fast-Loop/wiki/Edge-Slide)  
 ### Sub Modes
 [Sub Modes](https://github.com/Jrome90/Fast-Loop/wiki/Sub-Modes)
-
+### Options
+[Options](https://github.com/Jrome90/Fast-Loop/wiki/Options)  
 ### Other
 [Snapping](https://github.com/Jrome90/Fast-Loop/wiki/Snapping)  
 [Position Override](https://github.com/Jrome90/Fast-Loop/wiki/Position-Override)
