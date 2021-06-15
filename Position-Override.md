@@ -1,6 +1,7 @@
 # Position Override  
 For any number of loops(up to nine), position override gives you full control over where you place each individual loop along an edge.  
 
+![](https://github.com/Jrome90/Fast-Loop-Images/blob/main/Position_Override_UI.png)
 ### Slots
 There are nine slots. Each slot has N editable values equal to its slot number. The current slot depends on the number of loops you are inserting.  
 If you are inserting a single loop then the current slot is one. If you are inserting three loops then the current slot would be three. And so on.  
