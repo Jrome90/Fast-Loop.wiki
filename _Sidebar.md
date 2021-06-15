@@ -10,6 +10,7 @@
 [Options](https://github.com/Jrome90/Fast-Loop/wiki/Options)  
 ### Other
 [Snapping](https://github.com/Jrome90/Fast-Loop/wiki/Snapping)  
-[Position Override](https://github.com/Jrome90/Fast-Loop/wiki/Position-Override)
+[Position Override](https://github.com/Jrome90/Fast-Loop/wiki/Position-Override)  
+[Keyboard Shortcuts](https://github.com/Jrome90/Fast-Loop/wiki/Keyboard-Shortcuts)
 
 
