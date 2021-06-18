@@ -13,4 +13,5 @@
 [Position Override](https://github.com/Jrome90/Fast-Loop/wiki/Position-Override)  
 [Keyboard Shortcuts](https://github.com/Jrome90/Fast-Loop/wiki/Keyboard-Shortcuts)
 
-
+### Release Notes
+[0.0.9](https://github.com/Jrome90/Fast-Loop/wiki/Version-0.0.9)
