@@ -1,0 +1,46 @@
+# Version 0.0.9
+## New Features  
+### Fast Loop:  
+Insert loops into triangle fans.  
+<img src="https://github.com/Jrome90/Fast-Loop-Images/blob/main/Triangle_Fan_Insert.gif" width="256" height="256">  
+Results vary depending on the face the mouse cursor is over. One side of an edge will give expected result, while the other gives bad results.
+
+
+Position Override:
+[Click here for more Info](https://github.com/Jrome90/Fast-Loop/wiki/Position-Override)
+
+New submode: Perpendicular. Insert loops perpendicular to the edge. Toggle Hotkey(/)  
+<img src="https://github.com/Jrome90/Fast-Loop-Images/raw/main/Demo_Perpendicular.gif" width="256" height="256">
+
+Edge Slide:  
+  Edge Constrained Translation:  
+    Hold shift down while ECT is active to disable constrain to bounding edges.
+
+## Changes:
+Preferences:  
+option to toggle edge slide with spacebar to accommodate maya style nav users.  
+option to not draw lines that are behind geometry.  
+
+Fast Loop:  
+W to toggle change scale (Hold shift while changing scale for better precision)  
+C to toggle midpoint insertion  
+ctrl+left left click to select a loop  
+ctrl+shift+left click to remove loops  
+
+Changed Lock points hotkey to X Key   
+
+Mirrored mode is now a sub mode. It works with both single and multi loop.  
+
+Turning on the set flow button in the pie menu or set flow options makes it so that every loop inserted has the flow set.  
+Holding shift while it is active inverts that behavior.
+
+Added an Option to select the newly created edge loop(s) Toggle Hotkey(Q)  
+
+  Right Click pie menu:  
+	Activate Edge slide by switching the mode to edge slide in the pie menu.  
+
+
+## Bug Fixes:
+The advanced variant didn't swap left and right click when the option to do so was enabled.  
+Drawing lines had one too many indices resulting in a line going fom the last point to the origin.  
+Undoing while the tool is active caused multiple instances of the modal operator to run simultaneously.  
