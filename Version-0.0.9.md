@@ -24,6 +24,8 @@ option to not draw lines that are behind geometry.
 Fast Loop:  
 W to toggle change scale (Hold shift while changing scale for better precision)  
 C to toggle midpoint insertion  
+O to toggle multi loop offset
+ 
 ctrl+left left click to select a loop  
 ctrl+shift+left click to remove loops  
 
