@@ -31,7 +31,7 @@
 | Even                  | E                |
 | Flip                  | F                |
 
-# Shared
+# Shared Between Fast Loop and Fast Loop Classic
 | Action                    | HotKey                        |
 |---------------------------|-------------------------------|
 | Select Loop               | Ctrl+Left Click               |
