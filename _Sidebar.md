@@ -11,6 +11,7 @@
 ### Other
 [Snapping](https://github.com/Jrome90/Fast-Loop/wiki/Snapping)  
 [Position Override](https://github.com/Jrome90/Fast-Loop/wiki/Position-Override)  
+[Edge Slide Operator](https://github.com/Jrome90/Fast-Loop/wiki/Edge-Slide-Operator)  
 [Keyboard Shortcuts](https://github.com/Jrome90/Fast-Loop/wiki/Keyboard-Shortcuts)
 
 ### Release Notes
