@@ -41,8 +41,11 @@ Added an Option to select the newly created edge loop(s) Toggle Hotkey(Q)
   Right Click pie menu:  
 	Activate Edge slide by switching the mode to edge slide in the pie menu.  
 
-
 ## Bug Fixes:
 The advanced variant didn't swap left and right click when the option to do so was enabled.  
-Drawing lines had one too many indices resulting in a line going fom the last point to the origin.  
+Drawing lines had one too many indices resulting in a line going from the last point to the origin.  
+
 Undoing while the tool is active caused multiple instances of the modal operator to run simultaneously.  
+To fix this I needed a way to prevent it from running again. But now if it errors then The running state will get stuck on true.
+To remedy this I added a button in the user prefs to reset the state.
+**This is only needed if you used the Active tool**
