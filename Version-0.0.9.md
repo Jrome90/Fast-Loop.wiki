@@ -18,8 +18,18 @@ Edge Slide:
 
 ## Changes:
 Preferences:  
+option to not draw lines that are behind geometry  
 option to toggle edge slide with spacebar to accommodate maya style nav users.  
 option to not draw lines that are behind geometry.  
+
+### 0.0.9b:
+* Added a display settings tab.
+* moved option to not draw lines that are behind geometry to the display settings tab. 
+* Change the size of the preview lines in pixels.
+* Customize the colors of the preview lines.
+* Draw the points that make up the loops.
+* Change their size and customize their color.
+* Enable occlusion of the points behind geometry.
 
 Fast Loop:  
 W to toggle change scale (Hold shift while changing scale for better precision)  
