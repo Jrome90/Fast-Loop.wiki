@@ -26,3 +26,7 @@ This is intentional to reduce confusion when there are multiple loops and they o
 ### Multi Loop Offset (MLO)  
 Offset the loops so that one loop is directly under the mouse.  
 ![](https://github.com/Jrome90/Fast-Loop-Images/blob/main/Demo_MultiLoopOffset.gif)
+
+### Freeze Edge
+Freeze the edge to stop updating the current edge when hovered over.  
+If a loop is inserted while the edge is frozen, the edge is unfrozen.
