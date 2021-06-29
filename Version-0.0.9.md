@@ -31,6 +31,9 @@ option to not draw lines that are behind geometry.
 * Change their size and customize their color.
 * Enable occlusion of the points behind geometry.
 
+### 0.0.9c
+* Custom keymapping for Fast Loop. Modifier keys are not supported. 
+
 Fast Loop:  
 W to toggle change scale (Hold shift while changing scale for better precision)  
 C to toggle midpoint insertion  
@@ -50,6 +53,11 @@ Added an Option to select the newly created edge loop(s) Toggle Hotkey(Q)
 
   Right Click pie menu:  
 	Activate Edge slide by switching the mode to edge slide in the pie menu.  
+
+### 0.0.9c  
+* Pressing the , key Freezes the edge to stop the current edge from changing when hovering over other edges. Inserting a loop while an edge is frozen automatically unfreezes the edge.
+* Switch back to Fast Loop by pressing the keys 1-9 while edge slide is active. Only works when activated by spacebar or the pie menu.
+* Hotkeys displayed in the status bar are text only. Icons were removed. 
 
 ## Bug Fixes:
 The advanced variant didn't swap left and right click when the option to do so was enabled.  
