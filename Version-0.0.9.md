@@ -59,6 +59,10 @@ Added an Option to select the newly created edge loop(s) Toggle Hotkey(Q)
 * Switch back to Fast Loop by pressing the keys 1-9 while edge slide is active. Only works when activated by spacebar or the pie menu.
 * Hotkeys displayed in the status bar are text only. Icons were removed. 
 
+### 0.0.9d 
+* When an edge is frozen, Loop preview lines are now drawn when the mouse is not hovering over geometry.
+* If an edge is frozen, and position override is active, the loop preview will update in real time when changing values.
+
 ## Bug Fixes:
 The advanced variant didn't swap left and right click when the option to do so was enabled.  
 Drawing lines had one too many indices resulting in a line going from the last point to the origin.  
