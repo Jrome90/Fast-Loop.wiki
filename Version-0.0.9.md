@@ -61,7 +61,7 @@ Added an Option to select the newly created edge loop(s) Toggle Hotkey(Q)
 
 ### 0.0.9d 
 * When an edge is frozen, Loop preview lines are now drawn when the mouse is not hovering over geometry.
-* If an edge is frozen, and position override is active, the loop preview will update in real time when changing values.
+* If an edge is frozen, and position override is active, the loop preview will update in real time when changing values in the list.
 
 ## Bug Fixes:
 The advanced variant didn't swap left and right click when the option to do so was enabled.  
