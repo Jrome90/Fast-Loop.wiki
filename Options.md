@@ -1,7 +1,4 @@
 # Options  
-### Select New Edge Loops
-Automatically select the newly created edge loop(s).  
-![](https://github.com/Jrome90/Fast-Loop-Images/blob/main/Demo_Select_New.gif)
 
 ### Even  
 The shape of the inserted loop matches the shape of the loop indicated by the pink dot.  
