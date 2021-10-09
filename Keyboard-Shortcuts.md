@@ -11,7 +11,6 @@
 | Mirrored Submode         | M                  |
 | Perpendicular Submode    | /                  |
 |                          |                    |
-| Select New Edges         | Q                  |
 | Flip                     | F                  |
 | Even                     | E                  |
 | Multi Loop Offset        | O                  |
